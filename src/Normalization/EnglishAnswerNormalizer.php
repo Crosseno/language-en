@@ -14,7 +14,7 @@ final readonly class EnglishAnswerNormalizer implements AnswerNormalizerInterfac
     {
         if (!self::supportsIcuDataVersion(INTL_ICU_DATA_VERSION)) {
             throw new InvalidEnglishAnswer(\sprintf(
-                'English profile %s requires ICU data %s; runtime provides %s.',
+                'English profile %s requires ICU data >= %s; runtime provides %s.',
                 EnglishProfile::NORMALIZATION_ID,
                 EnglishProfile::ICU_REFERENCE_VERSION,
                 INTL_ICU_DATA_VERSION,
@@ -24,7 +24,7 @@ final readonly class EnglishAnswerNormalizer implements AnswerNormalizerInterfac
 
     private static function supportsIcuDataVersion(string $version): bool
     {
-        return $version === EnglishProfile::ICU_REFERENCE_VERSION;
+        return version_compare($version, EnglishProfile::ICU_REFERENCE_VERSION, '>=');
     }
 
     public function profileId(): string
