@@ -1,8 +1,7 @@
 {
   "schema": "crosseno-pack-policy",
   "version": 1,
-  "expectedInstalledSizeBytes": 5000000,
-  "distributionDecision": "Crosseno completed editorial review of the 1,000-answer CC0 development pack. Publication requires final release, contractual, and legal checks.",
-  "updatePolicy": "Data changes use a new calendar data version and require deterministic artifact regeneration.",
-  "largePackDecision": "Expansion beyond 1,000 answers is deferred until editorial corrections, source licensing, attribution, redistribution rights, benchmarks, and installed-size impact are reviewed."
+  "expectedInstalledSizeBytes": 16000000,
+  "distributionDecision": "Crosseno publishes a 3,000-answer short-and-easy English starter pack (lengths 3-8, difficulty <= 25) under CC0-1.0.",
+  "updatePolicy": "Data changes use a new calendar data version and require deterministic artifact regeneration."
 }

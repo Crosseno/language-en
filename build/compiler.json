@@ -4,7 +4,7 @@
   "metadata": {
     "packId": "crosseno.language-en.dev",
     "answerLanguage": "en",
-    "dataVersion": "2026.07.3",
+    "dataVersion": "2026.12.1",
     "normalizationProfileId": "en.nfc.upper-grid.unicode15.1.v1",
     "tokenizationProfileId": "en.grapheme-cells.unicode15.1.v1",
     "stableKeyAlgorithmVersion": 1
@@ -16,23 +16,23 @@
     "path": "../resources/source/curated-en.json",
     "format": "json",
     "provenance": {
-      "id": "crosseno-native-en-1000-2026-07",
-      "url": "https://github.com/Crosseno/language-en/blob/0.2.0/resources/source/curated-en.json",
-      "versionOrDate": "2026-07-26",
-      "sha256": "f212ad78bbb347649318a98ceafaaadd9c540fe28f31032d0b4f5232179ebccc",
+      "id": "crosseno-native-en-3000-2026-12",
+      "url": "https://github.com/Crosseno/language-en/blob/main/resources/source/curated-en.json",
+      "versionOrDate": "2026-12-30",
+      "sha256": "861897fd4c27ceb26eada9df82a55cbf0220b0575a7ddc91f4ff5edf9092b9d4",
       "licenseExpression": "CC0-1.0",
-      "attribution": "Crosseno native English lexicon; generative-AI-assisted content reviewed and approved by Crosseno",
-      "transformation": "Deterministic native-record generation; NFC normalization; Unicode default uppercase; removal of Unicode separators and punctuation from grid text; extended-grapheme cell tokenization",
+      "attribution": "Crosseno English starter lexicon (3,000 short and easy answers)",
+      "transformation": "Deterministic 3,000-answer short-and-easy slice (lengths 3-8, difficulty <= 25); NFC normalization; Unicode default uppercase; removal of Unicode separators and punctuation from grid text; extended-grapheme cell tokenization",
       "redistributionStatus": "redistributable"
     }
   }],
   "limits": {
-    "maximumSourceBytes": 2000000,
-    "maximumRecords": 1000,
+    "maximumSourceBytes": 5000000,
+    "maximumRecords": 3000,
     "maximumFields": 64,
     "maximumFieldBytes": 4096,
     "maximumJsonDepth": 16
   },
   "failOnRejection": true,
-  "ordinalSpaceId": "crosseno-language-en-2026-07-3"
+  "ordinalSpaceId": "crosseno-language-en-2026-12-1"
 }

@@ -25,7 +25,7 @@ final class EnglishPackTest extends TestCase
         self::assertSame('en', $manifest->metadata->answerLanguage->value);
         self::assertSame(EnglishProfile::NORMALIZATION_ID, $manifest->metadata->normalizationProfileId);
         self::assertSame(EnglishProfile::TOKENIZATION_ID, $manifest->metadata->tokenizationProfileId);
-        self::assertSame(1000, $manifest->recordCount);
+        self::assertSame(3000, $manifest->recordCount);
         self::assertSame(0, $manifest->rejectionCount);
         self::assertCount(1, $manifest->sources());
 
@@ -40,8 +40,9 @@ final class EnglishPackTest extends TestCase
             CandidateOrdering::RankDescending,
         ));
 
-        self::assertSame(2, $result->totalMatches);
-        self::assertSame('cat', $result->records()[0]->answer->displayText);
+        self::assertGreaterThanOrEqual(2, $result->totalMatches);
+        $displayTexts = array_map(static fn($record): string => $record->answer->displayText, $result->records());
+        self::assertContains('cat', $displayTexts);
         self::assertCount(3, $result->records()[0]->answer->cells());
     }
 

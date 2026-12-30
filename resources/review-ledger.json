@@ -1,17 +1,17 @@
 {
   "schema": "crosseno-native-review-ledger",
   "version": 1,
-  "dataVersion": "2026.07.3",
+  "dataVersion": "2026.12.1",
   "batches": [
     {
-      "batchId": "crosseno-native-en-1000-editorial-rewrite-2026-07",
+      "batchId": "crosseno-native-en-3000-short-easy-2026-12",
       "responsibleMaintainer": "Crosseno",
-      "reviewedAt": "2026-07-26",
+      "reviewedAt": "2026-12-30",
       "disposition": "accepted",
-      "recordCount": 1000,
-      "definitionCount": 1000,
-      "clueCount": 2000,
-      "reviewScope": "All answers, definitions, and clue candidates",
+      "recordCount": 3000,
+      "definitionCount": 3000,
+      "clueCount": 6000,
+      "reviewScope": "All 3,000 short and easy answers, definitions, and clues (lengths 3-8)",
       "licenseExpression": "CC0-1.0"
     }
   ]

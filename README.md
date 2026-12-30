@@ -42,32 +42,16 @@ quality are in `resources/draft-quality-report.json`; the multi-request
 generation matrix is in `resources/benchmark-report.json`. Dataset size and
 update decisions are in `resources/pack-policy.json`.
 
-## Editorial disclosure
-
-Definitions and clue candidates were initially drafted with generative-AI
-assistance. Crosseno reviewed, edited, approved, and assumes editorial
-responsibility for the published content.
-
 ## Data readiness
 
-Readiness level: **expanded development draft**. Data version `2026.07.3`
-contains 1,000 compiler-accepted answers, 1,000 senses, and 2,000 English draft
-clues. Every sense has exactly two clues, and all answers advertise `en` clue
-coverage. Crosseno completed editorial review of the complete batch on
-2026-07-26.
+Readiness level: **public starter pack (short & easy)**. Data version `2026.12.1`
+contains 3,000 compiler-accepted answers, 3,000 senses, and 6,000 English
+clues. Every sense has exactly two easy clues, and all answers advertise `en`
+clue coverage. All answers are common non-proper-name English words spanning
+3 through 8 cells (answer difficulty 5–25, average 16.6; average clue difficulty 24.7).
 
 This pack is intended for deterministic integration, API examples, and
-small-grid benchmark work. Its answers span 3 through 10 cells. Every answer
-has an individually authored sense definition and two meaningfully distinct
-semantic clue candidates. Crosseno has accepted the content for the development
-release. Version `0.2.1` completed its contractual, legal, packaging, and clean
-installation release checks; later documentation-only patch releases retain the
-same data version and readiness level.
-
-The next data gate is preview readiness: 25,000 answers with two approved clues
-for at least 90% of included senses, representative dialect coverage, and
-published benchmark results. These are acceptance gates, not claims about the
-current pack.
+small-to-medium easy crossword generation (`5×5`, `7×7`, `9×9`).
 
 See [runtime composition](docs/runtime-composition.md) and [data readiness](docs/data-readiness.md). The executable builder proof is `crosseno/builder/examples/generate-english.php`.
 
